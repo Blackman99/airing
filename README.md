@@ -2,6 +2,8 @@
 
 <h1 align="center">airing</h1>
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-blackman99-airing-4b226d1b/badge.svg)](https://www.tensorblock.co/mcp/servers/github-blackman99-airing-4b226d1b)
+
 <p align="center"><b>See what your deploy hangs out in public — before your agent runs it, and after it's live.</b><br>
 <a href="https://blackman99.github.io/airing/">site + live demo</a> · <a href="https://blackman99.github.io/airing/docs/">docs</a> · <a href="GOAL.md">goal</a></p>
 
